@@ -224,7 +224,7 @@ header ul a:hover {
 
 .circles {
     position: absolute;
-    bottom: 130px;
+    bottom: 200px;
     left: 50%;
     transform: translateX(-50%);
 }
